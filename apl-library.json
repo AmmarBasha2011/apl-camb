@@ -1,0 +1,20 @@
+{
+  "name": "camb",
+  "package": "camb",
+  "version": "1.0.0",
+  "title": "مكتبة camb — مكتبة camb للغة APL للغة APL",
+  "description": "مكتبة camb للغة APL. كلمات عربية للغة APL تلف حزمة camb.",
+  "entry": "camb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "camb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "camb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-camb"
+}
