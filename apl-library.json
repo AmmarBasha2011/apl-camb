@@ -3,7 +3,7 @@
  "package": "camb",
  "version": "1.0.0",
  "title": "مكتبة camb للغة APL",
- "description": "مكتبة camb للغة APL. كلمات عربية للغة APL تلف حزمة camb.",
+ "description": "حساب تباين إشعاع الخلفية الكونية بأسماء عربية: المعاملات، والهياكل، ومعالجة الأخطاء.",
  "entry": "camb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
